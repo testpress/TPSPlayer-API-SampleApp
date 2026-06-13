@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Optimized (Cache Hit)",
+    "org_code": "cg86ff",
+    "asset_id": "4ppNkUnmUDC",
+    "access_token": "92ddfd67-33b4-41bc-8972-f0301f60c144",
+    "cloudfront_url": "https://d3nhdut4hu7d0f.cloudfront.net/video_testing/4ppNkUnmUDC/video.mpd",
+    "drm": true
+  },
+  {
+    "title": "Current (Cache Hit)",
+    "org_code": "cg86ff",
+    "asset_id": "4ppNkUnmUDC",
+    "access_token": "92ddfd67-33b4-41bc-8972-f0301f60c144"
+  },
+  {
+    "title": "Optimized (Cache Miss)",
+    "org_code": "cg86ff",
+    "asset_id": "3uJPryJYzgT",
+    "access_token": "d3b179cb-6fe7-4677-85fc-ad87c8603edb",
+    "cloudfront_url": "https://d3nhdut4hu7d0f.cloudfront.net/video_testing/3uJPryJYzgT/video.mpd",
+    "drm": true
+  }
+  // {
+  //   "title": "Storage (Cache Miss)",
+  //   "org_code": "cg86ff",
+  //   "asset_id": "3uJPryJYzgT",
+  //   "access_token": "d3b179cb-6fe7-4677-85fc-ad87c8603edb"
+  // },
+  // {
+  //   "title": "HYD Optimized",
+  //   "org_code": "cg86ff",
+  //   "asset_id": "4ppNkUnmUDC",
+  //   "access_token": "92ddfd67-33b4-41bc-8972-f0301f60c144",
+  //   "cloudfront_url": "https://d3nhdut4hu7d0f.cloudfront.net/videos/4ppNkUnmUDC/video.mpd",
+  //   "drm": true
+  // },
+  // {
+  //   "title": "HYD Storage",
+  //   "org_code": "cg86ff",
+  //   "asset_id": "4ppNkUnmUDC",
+  //   "access_token": "92ddfd67-33b4-41bc-8972-f0301f60c144",
+  //   "cloudfront_url": "https://d3nhdut4hu7d0f.cloudfront.net/videos/4ppNkUnmUDC/video.mpd",
+  //   "drm": true
+  // }
+]
